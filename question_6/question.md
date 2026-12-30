@@ -1,4 +1,4 @@
-# Linux OPPE Question - Question 6
+# Question 6
 
 ## Problem Statement
 
