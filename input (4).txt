@@ -1,0 +1,8 @@
+1,Classic Kettle,Kitchen,24.99,12
+2,Smart Lamp,Home,59.00,0
+3,Mini Speaker,Electronics,35.50,7
+4,Ultra Blender,Kitchen,89.95,3
+5,Eco Bottle,Travel,9.75,0
+6,Pro Keyboard,Electronics,120.00,0
+7,Compact Charger,Electronics,14.20,25
+8,Portable Mouse,Electronics,18.40,9

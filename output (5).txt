@@ -1,0 +1,7 @@
+Category: Kitchen
+Most Expensive: Ultra Blender
+Cheapest: Classic Kettle
+
+Category: Electronics
+Most Expensive: Mini Speaker
+Cheapest: Compact Charger

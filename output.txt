@@ -1,0 +1,9 @@
+1 is a Special Number
+2 is a Special Number
+145 is a Special Number
+40585 is a Special Number
+123 is not a Special Number
+10 is not a Special Number
+100 is not a Special Number
+0 is an Invalid Number
+999999 is not a Special Number

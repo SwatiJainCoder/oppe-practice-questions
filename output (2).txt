@@ -1,0 +1,5 @@
+2026-09-14 09:00:07 post /login 401
+2026-09-14 09:00:15 get /api/orders 500
+2026-09-14 09:00:45 get /search 502
+2026-09-14 09:00:50 post /api/payment 422
+2026-09-14 09:00:55 get /dashboard 503
