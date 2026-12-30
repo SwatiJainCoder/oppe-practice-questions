@@ -1,0 +1,25 @@
+Expected filesystem structure:
+
+project root: ~/se2001/oppe_1.1/
+
+config/
+  nginx.conf                 regular file
+  blog.conf                  regular file
+  shop.conf                  regular file
+
+enabled/
+  default.conf -> ../config/nginx.conf
+  blog.conf    -> ../config/blog.conf
+  shop.conf    -> ../config/shop.conf
+
+backup/
+  nginx_backup.conf          hard link to config/nginx.conf
+  blog_backup.conf           hard link to config/blog.conf
+
+logs/
+  access.log                 regular file
+  error.log                  regular file
+  latest.log -> access.log
+
+Verify symbolic-link targets with readlink.
+Verify hard-link inode equality with ls -i or stat.
