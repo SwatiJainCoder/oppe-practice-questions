@@ -1,0 +1,10 @@
+# Application settings
+PORT = 8080
+HOST= localhost
+
+# database settings
+DB_NAME = student_db
+DB_USER = admin
+TIMEOUT = 30
+
+# end of file
