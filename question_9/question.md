@@ -24,5 +24,5 @@ Print the extracted email addresses in lowercase, one per line.
 ### Execution
 
 ```bash
-sed -E -n -f script.sed input.txt
+sed -E -f script.sed input.txt
 ```
